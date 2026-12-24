@@ -1,0 +1,80 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    @apply bg-brand-white text-brand-text;
+  }
+
+  body {
+    @apply font-sans bg-brand-white text-brand-text dark:bg-gray-900 dark:text-gray-100;
+    font-size: theme("fontSize.body[0]");
+    line-height: theme("fontSize.body[1].lineHeight");
+  }
+
+  h1 {
+    @apply font-serif text-brand-text font-bold;
+    font-size: theme("fontSize.h1[0]");
+    line-height: theme("fontSize.h1[1].lineHeight");
+  }
+
+  h2 {
+    @apply font-serif text-brand-text font-semibold;
+    font-size: theme("fontSize.h2[0]");
+    line-height: theme("fontSize.h2[1].lineHeight");
+  }
+
+  h3 {
+    @apply font-serif text-brand-text font-semibold;
+    font-size: theme("fontSize.h3[0]");
+    line-height: theme("fontSize.h3[1].lineHeight");
+  }
+
+  h4 {
+    @apply font-serif text-brand-text font-semibold;
+    font-size: theme("fontSize.h4[0]");
+    line-height: theme("fontSize.h4[1].lineHeight");
+  }
+    .image-style {
+    border-radius: 8px;
+    margin-bottom: 16px;
+    width: 100%
+  }
+
+  p {
+    @apply text-brand-text;
+    font-size: theme("fontSize.base[0]");
+    line-height: theme("fontSize.base[1].lineHeight");
+  }
+
+  a {
+    @apply text-brand-blue transition-opacity duration-200;
+  }
+
+  a:hover {
+    opacity: 0.8;
+  }
+}
+
+
+@layer utilities {
+  .text-muted {
+    @apply text-brand-muted;
+  }
+
+  .max-w-content {
+    max-width: 1080px;
+  }
+
+}
+
+.heading-blog{
+    text-align: center;
+    margin-top: 24px;
+}
